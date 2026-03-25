@@ -16,8 +16,8 @@
 
 <div class="card">
     <form method="POST" action="">
-        <input type="text" name="firstname" placeholder="Firstname" required>
-        <input type="text" name="lastname" placeholder="Lastname" required>
+        <input type="text" name="firstname" placeholder="First Name" required>
+        <input type="text" name="lastname" placeholder="Last Name" required>
         <input type="text" name="phone" placeholder="Phone Number" required>
         <textarea name="address" placeholder="Address" rows="3" required></textarea>
         <button type="submit" name="submit" class="btn-submit">Submit</button>
@@ -43,6 +43,5 @@
     } 
 ?>
 </div>
-
 </body>
 </html>
